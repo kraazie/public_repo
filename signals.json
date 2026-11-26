@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T14:42:51.501Z",
+  "generated_at": "2026-11-26T17:22:43.467Z",
   "symbols_processed": 470,
   "signals": [
     {
@@ -11753,7 +11753,7 @@
       "crtWeeklySignal": "HOLD"
     }
   ],
-  "updated_at": "2026-11-26T14:43:15.950Z",
+  "updated_at": "2026-11-26T17:23:06.541Z",
   "merged_with_bollinger": true,
   "merged_with_volume_spike": true,
   "merged_with_oversold": true,
